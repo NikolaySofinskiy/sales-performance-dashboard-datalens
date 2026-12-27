@@ -1,8 +1,8 @@
 # Создание интерактивного дашборда в Yandex DataLens для анализа эффективности продаж косметических брендов
 
-🔗 **Прямая ссылка на дашборд:** [https://datalens.yandex/0jexmaa3zg10k](https://datalens.yandex/0jexmaa3zg10k)
-
 Интерактивный BI-дашборд, разработанный для анализа продаж, выручки и ключевых продуктовых метрик косметических брендов. Проект выполнен по методологии сквозного проектирования: от сбора бизнес-требований на основе интервью до создания интерактивного прототипа.
+
+🔗 **Прямая ссылка на дашборд:** [https://datalens.yandex/0jexmaa3zg10k](https://datalens.yandex/0jexmaa3zg10k)
 
 ## Скриншот дашборда в DataLens
 <img width="1886" height="1007" alt="image" src="https://github.com/user-attachments/assets/ab3cabef-cc52-4593-bab6-e5ef2c73c961" />
